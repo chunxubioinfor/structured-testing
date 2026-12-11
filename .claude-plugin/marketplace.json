@@ -1,0 +1,15 @@
+{
+  "name": "structured-testing",
+  "description": "Claude Code plugins by Chunxu Han for research projects.",
+  "owner": {
+    "name": "Chunxu Han",
+    "url": "https://github.com/chunxubioinfor"
+  },
+  "plugins": [
+    {
+      "name": "structured-testing",
+      "source": "./",
+      "description": "Plan, write, run and report tests for research code and analysis results"
+    }
+  ]
+}

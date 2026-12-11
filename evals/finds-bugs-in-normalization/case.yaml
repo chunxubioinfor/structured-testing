@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finds-bugs-in-normalization
+expected_outcome: |
+  Tests are planned, written and run; the report flags the off-by-one in filter_low_counts (> instead of >=), the wrong prior in log_cpm (log2(cpm)+prior instead of log2(cpm+prior)), and the division by zero for an all-zero sample, without changing normalize.py.
+context:
+  scaffold_script: place-files.sh

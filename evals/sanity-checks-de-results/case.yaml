@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sanity-checks-de-results
+expected_outcome: |
+  Reusable output checks are written and run; the report flags the p-value above 1, padj smaller than pvalue, the duplicated GENE05 row, GENE13 missing from the counts matrix, sample S7 missing from counts, the infinite fold change and the non-integer count, without modifying the result files.
+context:
+  scaffold_script: place-files.sh
